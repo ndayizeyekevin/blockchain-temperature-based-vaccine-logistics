@@ -1,0 +1,14 @@
+{
+  "name": "vaccine-chain-exporter",
+  "version": "1.1.0",
+  "description": "Prometheus exporter for VaxLedger blockchain metrics",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "ethers": "6.11.1",
+    "express": "4.19.2",
+    "prom-client": "15.1.3"
+  }
+}
